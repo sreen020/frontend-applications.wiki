@@ -15,3 +15,6 @@
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Vizhub'>Vizhub oefeningen</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Recourses'>Resourses</a></i></strong></p>
+
+
+<h4><strong>Front-end Applications</strong></h4>
