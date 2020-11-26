@@ -21,7 +21,7 @@
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>Framework</a></i></strong></p>
 
-<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FE-Applications</a></i></strong></p>
+<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/FE-Applications'>FE-Applications</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Proces</a></i></strong></p>
 
