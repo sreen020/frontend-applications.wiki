@@ -23,13 +23,9 @@
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/FE-Applications'>FE-Applications</a></i></strong></p>
 
-<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Proces</a></i></strong></p>
+<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/FEA-Proces'>FEA Proces</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Cool stuff</a></i></strong></p>
-
-<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Evaluatie</a></i></strong></p>
-
-<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Logbook</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Recourses</a></i></strong></p>
 
