@@ -19,4 +19,12 @@ Zoals ik al eerder vertelde, is het voor mij belangrijk of er een goede document
 React = 231.000 questions op Stackoverflow
 Vue = 78k questions op Stackoverflow
 
+***React***
+React heeft verschillende manieren om componenten te definiëren. De meer moderne is om function components te schrijven (hooks) ipv. class components. Dat houdt in dat je een component maakt door simpelweg een JavaScript functie te schrijven.
+
+React gebruikt JSX, een variant op JavaScript die het geschikt maakt om HTML markup met dynamische JS code te combineren. Ook CSS wordt vaak met JS gegenereerd, waardoor het misschien ondertrouwd gaat voelen.
+
+***Vue***
+In Vue zal je componenten vooral schrijven met gebruik van “Single File Components”. Dat is een enkel bestand waarin 3 afzonderlijke delen los van elkaar te herkennen zijn: een <template> voor de HTML markup (met wat toevoegingen voor bv. dynamische data en loops), <script> voor al je JavaScript (bijvoorbeeld dynamische data en interactie), en optioneel <style> voor CSS (of Sass / Scss). Dit nodigt het automatisch uit tot een nette scheiding van structuur, gedrag en vorm.
+
 Uiteindelijk heb ik toch gekozen om te werken met React omdat dit mij meer aanspreek. Dit komt vooral omdat ik uiteindelijk iets wil gaan doen met React Native. Dit is een extensie van React om native applicaties te ontwikkelen.
