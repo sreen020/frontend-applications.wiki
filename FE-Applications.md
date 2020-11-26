@@ -109,7 +109,7 @@ Wanneer de code niet wordt gerunned of er zit een bug is de code kan het compone
 
 Wanneer een component niet wordt geüpdate, blijft hij hetzelfde als in de mounting fase.
 
-[FOTO]
+![](https://github.com/sreen020/frontend-data/blob/main/githubIMG/wiki_1.png)
 
 
 Elke fase hebben ieder hun eigen methodes:<br>
