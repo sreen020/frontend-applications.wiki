@@ -4,7 +4,53 @@ In dit hoofdstuk ga ik het hebben over hoe ik states, components en de lifecycle
 
 ***States***<br>
 
-***Components***<br>
+## Components
+
+Componenten zijn individuele stukjes code die herbruikbaar zijn. Ze lijken op functies maar een component returned HTML via een reder functie. React heeft 2 soorten componenten: class componenten en function componenten. In mijn project heb ik gebruik gemaakt van function components omdat dit sinds eerdere updates erg is verbeterd en de syntax lijkt op normale JS functies. Een function component ziet er zo uit:
+
+```js
+function FunctionComponent({props}) {
+  return (
+     <h1>Hallo  function component</> 
+  );
+}
+
+export default FunctionComponent;
+
+``` 
+
+En een Class component ziet er zo uit: 
+
+```js
+class ClassComponent extends React.Component {
+  render() {
+     <h1>Hallo  class component</> 
+  }
+}
+
+``` 
+
+Je kan componenten in elkaar nesten. In mijn project heb ik meerdere componenten gemaakt, elk component doet zijn eigen ding en kan herbruikt worden. Dit is mijn nesting tree van componenten:
+
+```
+<App>
+   <ZeroState />
+
+   <Aside>
+      <SelectYear />
+   <Aside />
+
+   <InformationBox>
+      <InformationFilter />
+   <InformationBox />
+
+   <Map>
+      <CreateMap />
+      <PlotPointsOnMap />
+   <Map />
+<App />
+
+``` 
 
 ## Lifecycle
 
