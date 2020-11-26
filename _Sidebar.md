@@ -25,7 +25,7 @@
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/FEA-Proces'>FEA Proces</a></i></strong></p>
 
-<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Cool stuff</a></i></strong></p>
+<p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Cool-stuff'>FEA Cool stuff</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-applications/wiki/Framework'>FEA Recourses</a></i></strong></p>
 
