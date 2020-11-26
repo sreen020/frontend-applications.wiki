@@ -2,7 +2,46 @@
 
 In dit hoofdstuk ga ik het hebben over hoe ik states, components en de lifecycle van mijn applicatie.
 
-***States***<br>
+## States
+In React betekend state de manier waarop een component zich moet renderen of gedragen. Hierdoor kunnen componenten dynamisch en interactief worden. In het onderstaande stuk tekst wordt er op een dummy manier uitgelegd wat state is. Ik heb tijdens het ontwikkelen van dit project meerdere keren terug gedacht aan dit artikel.(https://thinkster.io/tutorials/understanding-react-state)
+
+“That’s right — the temperature! Now, let's go one level deeper: what is “temperature”? The answer is that it’s a measurement of thermal energy — the key word for us being measurement, because that implies it is tracked with a known value (any number between absolute zero and absolute hot).
+If you think about it, that’s kind of incredible. If you can change the value on a thermometer, that means you have the ability to put a piece of matter into a different state. With water, simply put it in your freezer (below 32F) and its state will change from liquid to a solid.”
+
+In mijn project heb ik meerdere states gebruikt, deze heb ik zo neergezet:
+
+```js
+  const [loaded, setLoaded] = useState(false);
+  const [selectedYears, setSelectedYears] = useState(null);
+  const [allYears, setAllYears] = useState(null);
+  const [mapData, setMapData] = useState(null);
+  const [plotPoints, setPlotPoints] = useState(null);
+  const [zeroState, setZeroState] = useState(null);
+```
+
+Door het aanpassen van de setTestState verandert de manier van renderen of gedragen van testState. Wanneer ik een state wil gebruiken of aanpassen binnen een bepaald component kan ik dit meegeven dmv: 
+```js
+<Component testState={testState} setTestState={setTestState} />
+```
+
+**Loaded**<br>
+Hier wordt de state van het loading screen veranderd. Ik check hier of het laden klaar is. Wanneer dit (nog) niet het geval is, wordt het laadscherm getoond. Wanneer alle data binnen is gehaald wordt de state aangepast en dus het laadscherm weggehaald.
+```js
+  } else if (!loaded) {
+    return <div className="loadingScreen">Loading...</div>;
+  } else {
+    return null;
+  }
+```
+**AllYears**<br>
+Dit is de data waarin de parkeerautomaten staan van alle jaren.
+
+**selectedYears**<br>
+Hier wordt er geregistreerd op welk jaar de gebruiker wilt filteren. De allYears data wordt hier gefilterd. Deze data is weer te gebruiken om de punten op de kaart te plotten.
+
+**mapData**<br>
+Hier wordt de data binnengehaald waarmee de kaart van Nederland wordt gebouwd.
+
 
 ## Components
 
