@@ -23,7 +23,7 @@ Ik heb een groot deel van mijn oude D3 code letterlijk kunnen kopiëren en plakk
 });
 
 ```
-
+<br><br><br>
 Een andere grote iteratieslag heb ik gemaakt om van classes over te gaan op hooks. Hiervoor had ik meerder redenen.
 - “This” was al onoverzichtelijk / onbegrijpelijk in een kleine scope, laat staan als ik straks een grotere applicatie heb.
 - In plaats van lifecycle methods kon ik hier gewoon useEffect() gebruiken.
