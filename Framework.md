@@ -10,10 +10,11 @@ De helft hiervan viel al snel af. Angular lijkt me vet om te leren maar heeft ee
 
 Uiteindelijk hou ik React en Vue over, deze twee frameworks komen redelijk overeen. 
 
-![](https://github.com/sreen020/frontend-data/blob/main/githubIMG/react.svg)
-    <td>![](https://github.com/sreen020/frontend-data/blob/main/githubIMG/vue.png)</td>
 
 **React VS Vue**<br>
+
+<img src="https://github.com/sreen020/frontend-data/blob/main/githubIMG/react.svg" width="300px">
+<img src="https://github.com/sreen020/frontend-data/blob/main/githubIMG/vue.png" width="300px">
 
 Vue en React zijn allebei “lightweight” en open-source frameworks die gebruikt worden om complexe apps te bouwen. Beide gebruiken ze dingen als components, two-way data binding en een virtuele DOM. Over de laatste jaren zijn ze beiden in populariteit gestegen. 
 
