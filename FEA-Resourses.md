@@ -31,7 +31,7 @@
 - https://www.youtube.com/watch?v=Oioo0IdoEls
 - https://blog.logrocket.com/the-new-react-lifecycle-methods-in-plain-approachable-language-61a2105859f3/
 
-**D3 + D3**
+**D3 + React**
 - https://observablehq.com/@d3/d3-ascending
 - https://stackoverflow.com/questions/38003524/d3-js-event-when-two-radio-buttons-selected
 - https://stackoverflow.com/questions/10876953/how-to-make-a-radio-button-unchecked-by-clicking-it
