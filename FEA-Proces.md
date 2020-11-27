@@ -63,8 +63,8 @@ Aan het eind van week 1 had ik bijna mijn hele FE Data app omgezet naar react, b
 <br><br>
 Als ik nu terugkijk op de afgelopen twee weken ben ik eigenlijk nog niet helemaal tevreden. Ik heb zeker mijn best gedaan en het aantal ingestoken uren liegt er niet om. Toch had ik verwacht dat ik deze weken een super vette app zou neerzetten met gave nieuwe features. Dit was misschien iets te optimistisch. Toch heb ik me weer door een nieuwe uitdaging heen gesleept. 
 <br><br>
-Wat zou ik anders gedaan moeten hebben?
+**Wat zou ik anders gedaan moeten hebben?**<br>
 Ik heb eigenlijk een beetje spijt dat ik niet voor Vue gekozen heb. Tijdens de eerste week las ik steeds vaker op internet dat Vue een lagere leercurve heeft en daardoor beter te begrijpen is als eerste framework. 
 <br><br>
-Waar ben ik trots op?
+**Waar ben ik trots op?**<br>
 Ondanks dat mijn kennis nog niet geweldig is, heb ik toch binnen twee weken een app geproduceerd met een framework waar ik nog niks van afwist. 
